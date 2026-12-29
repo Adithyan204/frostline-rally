@@ -1,4 +1,5 @@
 # Frostline Rally
+[Play it here](https://frostline-rally.onrender.com)
 
 A rally game that runs in the browser: four cars, four maps, up to seven AI rivals, and online rooms for up to eight players.
 
